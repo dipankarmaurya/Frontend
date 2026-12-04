@@ -1,0 +1,11 @@
+.completed{
+    text-decoration: line-through;
+}
+.pending{
+    text-decoration: none;
+}   
+.todo-container{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
